@@ -83,8 +83,8 @@ export default function Footer() {
                 +91 76662 59073
               </a>
             </li>
-            <li className="flex items-start gap-1.5 justify-center md:justify-start">
-              <Phone className="w-4 h-4 mt-0.5" />
+            <li className="flex items-start gap-2">
+              <Phone className="w-4 h-4 mt-0.5 shrink-0" />
               <a href="tel:+917338065815" className="hover:text-cyan-700 dark:hover:text-cyan-400 transition">
                 +91 73380 65815
               </a>
