@@ -48,6 +48,12 @@ export const metadata: Metadata = {
       "Software products, websites, digital cards, and social media bundles for modern businesses.",
     images: ["/nt_logo.png"],
   },
+  verification: {
+    other: {
+      "business-profile-verification":
+        "hWvt0c3Hfa0yVv9Qjc_dWeUrqDEQ_ZofFwknXZNb1R0",
+    },
+  },
 };
 
 export default function RootLayout({
